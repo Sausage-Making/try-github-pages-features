@@ -1,0 +1,1 @@
+alert('Simple test: Hullo!');
